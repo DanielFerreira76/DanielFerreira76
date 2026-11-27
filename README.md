@@ -2,11 +2,9 @@
 
 **`Desenvolvedor FullStack em Formação`**
 
-Olá! Me chamo **Daniel** e sou estudante de **Engenharia de Software (2º semestre)**. Atualmente, estou desenvolvendo meus conhecimentos em programação e desenvolvimento de software, com foco na área **Full Stack**.
+Olá! Me chamo **Daniel** e sou estudante de **Engenharia de Software**. Atualmente, estou desenvolvendo meus conhecimentos em programação e desenvolvimento de software, com foco na área **Full Stack**.
 
-Tenho interesse em tecnologias como Python, JavaScript, HTML e CSS, e gosto de transformar o que aprendo em projetos práticos. Utilizo o GitHub para compartilhar meus projetos, registrar minha evolução e construir meu portfólio como desenvolvedor.
-
-Estou sempre em busca de novos conhecimentos, desafios e oportunidades para evoluir profissionalmente na área de tecnologia.
+Tenho interesse em tecnologias como Python, JavaScript, HTML e CSS, e gosto de transformar o que aprendo em projetos práticos. Utilizo o GitHub para compartilhar meus projetos, registrar minha evolução e construir meu portfólio como desenvolvedor e Git para versionar os meus códigos. Estou sempre em busca de novos conhecimentos, desafios e oportunidades para evoluir profissionalmente na área de tecnologia.
 
 ---
 
@@ -46,11 +44,27 @@ Estou sempre em busca de novos conhecimentos, desafios e oportunidades para evol
 />
 <img 
     align="left" 
+    alt="GitHub" 
+    title="GitHub"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" 
+/>
+<img 
+    align="left" 
     alt="Python" 
     title="Python"
     width="30px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Visual Studio Code" 
+    title="Visual Studio Code" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://devicons.io/devicons/icons/visual-studio-code.svg"
 />
 
 <br/>
