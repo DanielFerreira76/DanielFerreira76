@@ -80,6 +80,8 @@ Tenho interesse em tecnologias como Python, JavaScript, HTML e CSS, e gosto de t
         />
         <img src="https://github-stats-extended.vercel.app/api?username=danielferreira76&theme=light_github" alt="Anurag's GitHub stats" />
     </picture>
+</p>
+<p>
     <picture>
         <source
           srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=danielferreira76&langs_count=4&theme=dark_github"
