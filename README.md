@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack em Formação`**
 
-Olá! Me chamo **Daniel** e sou estudante de **Engenharia de Software**. Atualmente, estou desenvolvendo meus conhecimentos em programação e desenvolvimento de software, com foco na área **Full Stack**.
+Olá! Me chamo **Daniel** e sou estudante de **Engenharia de Software (3º Semestre)**. Atualmente, estou desenvolvendo meus conhecimentos em programação e desenvolvimento de software, com foco na área **Full Stack**.
 
 Tenho interesse em tecnologias como Python, JavaScript, HTML e CSS, e gosto de transformar o que aprendo em projetos práticos. Utilizo o GitHub para compartilhar meus projetos, registrar minha evolução e construir meu portfólio como desenvolvedor e Git para versionar os meus códigos. Estou sempre em busca de novos conhecimentos, desafios e oportunidades para evoluir profissionalmente na área de tecnologia.
 
