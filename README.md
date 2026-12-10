@@ -8,6 +8,20 @@ Tenho interesse em tecnologias como Python, JavaScript, HTML e CSS, e gosto de t
 
 ---
 
+### Estatísticas
+
+<p>
+    <picture>
+        <source
+          srcset="https://github-stats-extended.vercel.app/api?username=danielferreira76&theme=dark_github"
+          media="(prefers-color-scheme: dark)"
+        />
+        <img src="https://github-stats-extended.vercel.app/api?username=danielferreira76&theme=light_github" alt="Anurag's GitHub stats" />
+    </picture>
+</p>
+
+---
+
 ### Linguagens e Tecnologias
 
 <img 
@@ -66,27 +80,3 @@ Tenho interesse em tecnologias como Python, JavaScript, HTML e CSS, e gosto de t
     style="padding-right: 10px;" 
     src="https://devicons.io/devicons/icons/visual-studio-code.svg"
 />
-
-<br/>
-<br/>
-
-### Estatísticas
-
-<p>
-    <picture>
-        <source
-          srcset="https://github-stats-extended.vercel.app/api?username=danielferreira76&theme=dark_github"
-          media="(prefers-color-scheme: dark)"
-        />
-        <img src="https://github-stats-extended.vercel.app/api?username=danielferreira76&theme=light_github" alt="Anurag's GitHub stats" />
-    </picture>
-</p>
-<p>
-    <picture>
-        <source
-          srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=danielferreira76&langs_count=4&theme=dark_github"
-          media="(prefers-color-scheme: dark)"
-        />
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=danielferreira76&langs_count=4&theme=light_github" alt="Top Langs" />
-    </picture>
-</p>
